@@ -1,0 +1,1 @@
+package com.ynu.domain.yyy.service;

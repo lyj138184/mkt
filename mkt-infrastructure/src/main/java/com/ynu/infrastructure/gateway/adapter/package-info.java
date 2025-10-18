@@ -1,0 +1,1 @@
+package com.ynu.infrastructure.gateway.adapter;
